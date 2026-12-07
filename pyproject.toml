@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eolcheck"
+version = "0.1.0"
+description = "Signale les composants d'une stack en fin de vie, d'après endoflife.date"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+eolcheck = "eolcheck.cli:main"
+
+[tool.setuptools]
+packages = ["eolcheck"]
