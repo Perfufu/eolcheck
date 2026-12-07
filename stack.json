@@ -1,0 +1,7 @@
+[
+  {"product": "python", "version": "3.10"},
+  {"product": "postgresql", "version": "14"},
+  {"product": "php", "version": "8.2"},
+  {"product": "nodejs", "version": "22"},
+  {"product": "python", "version": "3.13"}
+]
